@@ -1,0 +1,36 @@
+*{
+  
+   background-color: cadetblue;
+}
+.stopWatch{
+   width: 90%;
+   /* background-color: darkcyan; */
+   /* background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdpDxndZl4aXYUbOdl7F7FWqP9YcNsckj8WQ&s) ; */
+   max-width: 600px;
+   background-size: cover;
+   background-position: center;
+   text-align: center;
+   padding: 40px 0;
+   color: #fff;
+   margin: 200px auto 0;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.2)
+     ;
+}
+
+.stopWatch h1{
+   font-size: 74px;
+   font-weight: 300;
+}
+
+.buttons{
+   /* display: flex; */
+   margin: 0 20px;
+   cursor: pointer;
+   font-size:50px ;
+   font-weight: 600;
+   gap: 30px;
+}
+
+#play{
+   font-size: 80px;
+}
